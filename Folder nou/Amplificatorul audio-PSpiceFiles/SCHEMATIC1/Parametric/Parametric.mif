@@ -1,0 +1,5 @@
+ lib=D:\orCadToate\tools\PSpice\Library\diode.lib, offset=465129, size=237
+ lib=D:\orCadToate\tools\PSpice\Library\pwrbjt.lib, offset=225078, size=339
+ lib=D:\orCadToate\tools\PSpice\Library\pwrbjt.lib, offset=226449, size=354
+ lib=D:\orCadToate\tools\PSpice\Library\burr_brn.lib, offset=278017, size=1290
+ lib=D:\orCadToate\tools\PSpice\Library\breakout.lib, offset=8241, size=133

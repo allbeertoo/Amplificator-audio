@@ -1,0 +1,378 @@
+
+**** 05/15/25 23:21:45 *** PSpice 24.1.0 (26 February 2025) *** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-Time"  [ c:\users\ojb_o\appdata\roaming\spb_data\cdssetup\workspace\projects\amplificatorul audio\amplificat
+
+
+ ****     CIRCUIT DESCRIPTION
+
+
+******************************************************************************
+
+
+
+
+** Creating circuit file "Time.cir" 
+** WARNING: THIS AUTOMATICALLY GENERATED FILE MAY BE OVERWRITTEN BY SUBSEQUENT SIMULATIONS
+
+*Libraries: 
+* Profile Libraries :
+* Local Libraries :
+* From [PSPICE NETLIST] section of C:\Users\ojb_o\AppData\Roaming\SPB_Data\cdssetup\OrCAD_PSpice\24.1.0\PSpice.ini file:
+.lib "nom.lib" 
+
+*Analysis directives: 
+.TRAN 5m 10ms 0 10us 
+.FOUR 1k 10 V([VOUT]) 
+.OPTIONS ADVCONV
+.PROBE64 V(alias(*)) I(alias(*)) W(alias(*)) D(alias(*)) NOISE(alias(*)) 
+.INC "..\SCHEMATIC1.net" 
+
+
+
+**** INCLUDING SCHEMATIC1.net ****
+* source AMPLIFICATORUL AUDIO
+X_U6B         N48511 N48649 VCC -VCC N48603 OPA2604/BB
+Q_Q3         VCC N47707 VOUT TIP41C
+Q_Q4         VCC N47637 N47707 TIP41C
+X_U6A         N48405 N48597 VCC -VCC N48497 OPA2604/BB
+V_-VCC         -VCC 0 -20
+D_D2         N47817 N47991 D1N914 
+R_R8         0 N48709 R_R8 1k TC=0,0 
+.model        R_R8 RES R=1 DEV=0.1% TC1=0 TC2=0
+C_C1         VIN N48297  10n  TC=0,0 
+R_R1         N49465 N48297 R_R1 90.9k TC=0,0 
+.model        R_R1 RES R=1 DEV=0.1% TC1=0 TC2=0
+R_R16         -VCC N48037  1k TC=0,0 
+R_R13         N48709 N49031 R_R13 15.4k TC=0,0 
+.model        R_R13 RES R=1 DEV=0.1% TC1=0 TC2=0
+X_U5B         N48297 N48393 VCC -VCC N48393 OPA2604/BB
+D_D1         N47711 N47817 D1N914 
+D_D4         N47991 N48037 D1N914 
+R_R2         N48393 N48405 R_R2 2.26k TC=0,0 
+.model        R_R2 RES R=1 DEV=0.1% TC1=0 TC2=0
+R_R15         N47637 VCC  1k TC=0,0 
+R_R7         N48649 N48929 R_R7 88.6k TC=0,0 
+.model        R_R7 RES R=1 DEV=0.1% TC1=0 TC2=0
+Q_Q7         VOUT N48163 -VCC TIP41C
+V_V3         VIN 0  AC 1
++SIN 0 700u 1000 0 0 0
+R_R3         0 N48597 R_R3 1k TC=0,0 
+.model        R_R3 RES R=1 DEV=0.1% TC1=0 TC2=0
+C_C2         0 N48405  10n  TC=0,0 
+D_D3         N47637 N47711 D1N914 
+R_R5         N48497 N48511 R_R5 1k TC=0,0 
+.model        R_R5 RES R=1 DEV=0.1% TC1=0 TC2=0
+R_R6         0 N48649 R_R6 12.41k TC=0,0 
+.model        R_R6 RES R=1 DEV=0.1% TC1=0 TC2=0
+V_VCC         VCC 0 20V
+X_U7B         N48603 N48709 VCC -VCC N47817 OPA2604/BB
+R_R4         N48597 N48911 R_R4 {R4val} TC=0,0 
+.model        R_R4 RES R=1 DEV=0.1% TC1=0 TC2=0
+R_R17         VOUT 0  5 TC=0,0 
+Q_Q6         VOUT N48037 N48163 TIP42C
+X_R14         N48929 N48929 N48603 POT PARAMS: SET={set} VALUE=50k
+R_R18         0 N49465  2.74k TC=0,0 
+R_R19         N48911 N48497  2.05k TC=0,0 
+R_R20         N49031 N47817  590 TC=0,0 
+.PARAM  set=0.5 r4val=61.9k
+
+**** RESUMING Time.cir ****
+.END
+
+**** 05/15/25 23:21:45 *** PSpice 24.1.0 (26 February 2025) *** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-Time"  [ c:\users\ojb_o\appdata\roaming\spb_data\cdssetup\workspace\projects\amplificatorul audio\amplificat
+
+
+ ****     Diode MODEL PARAMETERS
+
+
+******************************************************************************
+
+
+
+
+               D1N914          X_U6B.DX        X_U6A.DX        X_U5B.DX        
+          IS  168.100000E-21  800.000000E-18  800.000000E-18  800.000000E-18 
+         ISR  100.000000E-12                                                 
+          BV  100                                                            
+         IBV  100.000000E-06                                                 
+          RS     .1                                                          
+          TT   11.540000E-09                                                 
+         CJO    4.000000E-12                                                 
+          VJ     .75                                                         
+           M     .3333                                                       
+
+
+               X_U7B.DX        
+          IS  800.000000E-18 
+
+
+**** 05/15/25 23:21:45 *** PSpice 24.1.0 (26 February 2025) *** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-Time"  [ c:\users\ojb_o\appdata\roaming\spb_data\cdssetup\workspace\projects\amplificatorul audio\amplificat
+
+
+ ****     BJT MODEL PARAMETERS
+
+
+******************************************************************************
+
+
+
+
+               TIP41C          TIP42C          
+               NPN             PNP             
+       LEVEL    1               1            
+          IS  457.500000E-15   66.190000E-15 
+          BF  156.7           137.6          
+          NF    1               1            
+         VAF   50             100            
+         IKF    3.296           1.642        
+         ISE    1.346000E-12  862.200000E-15 
+          NE    1.34            1.481        
+          BR    7.639           5.88         
+          NR    1               1            
+         IKR    8.131000E-03    3.555        
+         ISC  604.100000E-15  273.500000E-15 
+          NC    2.168           1.24         
+          NK     .5961           .5695       
+         ISS    0               0            
+          RB     .1              .1          
+          RE    0               0            
+          RC     .09129          .07939      
+         CJE  433.000000E-12  390.100000E-12 
+         VJE     .75             .75         
+         MJE     .5              .4343       
+         CJC  278.700000E-12  870.400000E-12 
+         VJC     .75             .75         
+         MJC     .385            .6481       
+        XCJC    1               1            
+         CJS    0               0            
+         VJS     .75             .75         
+          TF   37.340000E-09   23.210000E-09 
+         XTF    1.163           5.982        
+         VTF   10              10            
+         ITF   35.68           71.33         
+          TR    1.412000E-06  235.400000E-09 
+         XTB    2.2             2            
+          KF    0               0            
+          AF    1               1            
+          CN    2.42            2.2          
+           D     .87             .52         
+
+
+**** 05/15/25 23:21:45 *** PSpice 24.1.0 (26 February 2025) *** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-Time"  [ c:\users\ojb_o\appdata\roaming\spb_data\cdssetup\workspace\projects\amplificatorul audio\amplificat
+
+
+ ****     Junction FET MODEL PARAMETERS
+
+
+******************************************************************************
+
+
+
+
+               X_U6B.JX        X_U6A.JX        X_U5B.JX        X_U7B.JX        
+               PJF             PJF             PJF             PJF             
+         VTO   -1              -1              -1              -1            
+        BETA    2.528000E-03    2.528000E-03    2.528000E-03    2.528000E-03 
+          IS   12.500000E-12   12.500000E-12   12.500000E-12   12.500000E-12 
+
+
+**** 05/15/25 23:21:45 *** PSpice 24.1.0 (26 February 2025) *** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-Time"  [ c:\users\ojb_o\appdata\roaming\spb_data\cdssetup\workspace\projects\amplificatorul audio\amplificat
+
+
+ ****     Resistor MODEL PARAMETERS
+
+
+******************************************************************************
+
+
+
+
+               R_R8            R_R1            R_R13           R_R2            
+           R    1               1               1               1            
+
+
+               R_R7            R_R3            R_R5            R_R6            
+           R    1               1               1               1            
+
+
+               R_R4            
+           R    1            
+
+
+**** 05/15/25 23:21:45 *** PSpice 24.1.0 (26 February 2025) *** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-Time"  [ c:\users\ojb_o\appdata\roaming\spb_data\cdssetup\workspace\projects\amplificatorul audio\amplificat
+
+
+ ****     INITIAL TRANSIENT SOLUTION       TEMPERATURE =   27.000 DEG C
+
+
+******************************************************************************
+
+
+
+ NODE   VOLTAGE     NODE   VOLTAGE     NODE   VOLTAGE     NODE   VOLTAGE
+
+
+(  VCC)   20.0000  (  VIN)    0.0000  ( -VCC)  -20.0000  ( VOUT)     .5693      
+
+(N47637)    2.0545 (N47707)    1.3843 (N47711)    1.0710 (N47817)     .0874     
+
+(N47991)    -.0408 (N48037)    -.1690 (N48163)  -19.1880 (N48297)-4.251E-06     
+
+(N48393) 1.754E-06 (N48405) 1.651E-06 (N48497) 497.2E-06 (N48511) 497.2E-06     
+
+(N48597) 7.610E-06 (N48603)     .0051 (N48649) 503.1E-06 (N48709)     .0051     
+
+(N48911) 481.5E-06 (N48929)     .0041 (N49031)     .0844 (N49465)-124.4E-09     
+
+(X_U5B.6)-5.618E-09                   (X_U5B.7) 1.756E-06                       
+
+(X_U5B.8) 1.756E-06                   (X_U5B.9)    0.0000                       
+
+(X_U6A.6)-1.587E-06                   (X_U6A.7) 497.4E-06                       
+
+(X_U6A.8) 497.4E-06                   (X_U6A.9)    0.0000                       
+
+(X_U6B.6)-16.31E-06                   (X_U6B.7)     .0051                       
+
+(X_U6B.8)     .0051                   (X_U6B.9)    0.0000                       
+
+(X_U7B.6)     .0052                   (X_U7B.7)    -.3397                       
+
+(X_U7B.8)    -.3397                   (X_U7B.9)    0.0000                       
+
+(X_U5B.10)    -.6016                  (X_U5B.11)  -19.8000                      
+
+(X_U5B.12)  -19.8000                  (X_U5B.53)   17.0000                      
+
+(X_U5B.54)  -17.0000                  (X_U5B.90) 90.80E-09                      
+
+(X_U5B.91)   50.0000                  (X_U5B.92)  -50.0000                      
+
+(X_U5B.99)    0.0000                  (X_U6A.10)    -.6016                      
+
+(X_U6A.11)  -19.8000                  (X_U6A.12)  -19.8000                      
+
+(X_U6A.53)   17.0000                  (X_U6A.54)  -17.0000                      
+
+(X_U6A.90) 7.700E-06                  (X_U6A.91)   50.0000                      
+
+(X_U6A.92)  -50.0000                  (X_U6A.99)    0.0000                      
+
+(X_U6B.10)    -.6011                  (X_U6B.11)  -19.8000                      
+
+(X_U6B.12)  -19.8000                  (X_U6B.53)   17.0000                      
+
+(X_U6B.54)  -17.0000                  (X_U6B.90) 40.51E-06                      
+
+(X_U6B.91)   50.0000                  (X_U6B.92)  -50.0000                      
+
+(X_U6B.99)    0.0000                  (X_U7B.10)    -.5965                      
+
+(X_U7B.11)  -19.8000                  (X_U7B.12)  -19.8000                      
+
+(X_U7B.53)   17.0000                  (X_U7B.54)  -17.0000                      
+
+(X_U7B.90)  -17.0830                  (X_U7B.91)   50.0000                      
+
+(X_U7B.92)  -50.0000                  (X_U7B.99)    0.0000                  
+
+
+
+
+    VOLTAGE SOURCE CURRENTS
+    NAME         CURRENT
+
+    V_-VCC       5.915E+00
+    V_V3         0.000E+00
+    V_VCC       -6.046E+00
+    X_U6B.VB    -1.631E-10
+    X_U6B.VC     1.700E-11
+    X_U6B.VE     1.701E-11
+    X_U6B.VLIM   4.051E-08
+    X_U6B.VLP   -5.000E-11
+    X_U6B.VLN   -5.000E-11
+    X_U6A.VB    -1.587E-11
+    X_U6A.VC     1.700E-11
+    X_U6A.VE     1.700E-11
+    X_U6A.VLIM   7.700E-09
+    X_U6A.VLP   -5.000E-11
+    X_U6A.VLN   -5.000E-11
+    X_U5B.VB    -5.617E-14
+    X_U5B.VC     1.700E-11
+    X_U5B.VE     1.700E-11
+    X_U5B.VLIM   9.080E-11
+    X_U5B.VLP   -5.000E-11
+    X_U5B.VLN   -5.000E-11
+    X_U7B.VB     5.166E-08
+    X_U7B.VC     1.691E-11
+    X_U7B.VE     1.709E-11
+    X_U7B.VLIM  -1.708E-02
+    X_U7B.VLP   -6.708E-11
+    X_U7B.VLN   -3.292E-11
+
+    TOTAL POWER DISSIPATION   2.39E+02  WATTS
+
+
+**** 05/15/25 23:21:45 *** PSpice 24.1.0 (26 February 2025) *** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-Time"  [ c:\users\ojb_o\appdata\roaming\spb_data\cdssetup\workspace\projects\amplificatorul audio\amplificat
+
+
+ ****     FOURIER ANALYSIS                 TEMPERATURE =   27.000 DEG C
+
+
+******************************************************************************
+
+
+
+FOURIER COMPONENTS OF TRANSIENT RESPONSE V(VOUT)
+
+
+
+ DC COMPONENT =   5.6411E-01
+
+ HARMONIC   FREQUENCY     FOURIER     NORMALIZED     PHASE     NORMALIZED
+    NO         (HZ)      COMPONENT     COMPONENT     (DEG)     PHASE (DEG)
+
+     1    1.0000E+03   7.5093E+00   1.0000E+00   1.0190E+00   0.0000E+00
+     2    2.0000E+03   6.0605E-03   8.0706E-04   8.7435E+01   8.5397E+01
+     3    3.0000E+03   3.5786E-03   4.7656E-04   3.0144E+00  -4.2510E-02
+     4    4.0000E+03   3.3477E-04   4.4581E-05  -7.5965E+01  -8.0040E+01
+     5    5.0000E+03   2.3604E-04   3.1434E-05  -1.7304E+02  -1.7814E+02
+     6    6.0000E+03   5.7318E-05   7.6329E-06   6.5732E+01   5.9618E+01
+     7    7.0000E+03   4.1136E-05   5.4780E-06   5.1306E+01   4.4173E+01
+     8    8.0000E+03   3.7066E-05   4.9360E-06   4.9419E+01   4.1268E+01
+     9    9.0000E+03   1.5847E-05   2.1103E-06  -3.9444E+01  -4.8615E+01
+    10    1.0000E+04   5.8308E-05   7.7648E-06   3.5501E+01   2.5311E+01
+
+
+     TOTAL HARMONIC DISTORTION =   9.3894E-02 PERCENT
+
+
+          JOB CONCLUDED
+
+**** 05/15/25 23:21:45 *** PSpice 24.1.0 (26 February 2025) *** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-Time"  [ c:\users\ojb_o\appdata\roaming\spb_data\cdssetup\workspace\projects\amplificatorul audio\amplificat
+
+
+ ****     JOB STATISTICS SUMMARY
+
+
+******************************************************************************
+
+
+
+  Total job time (using Solver 1)   =         .27
+

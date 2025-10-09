@@ -1,0 +1,20 @@
+** Profile: "SCHEMATIC1-Parametric"  [ c:\users\ojb_o\appdata\roaming\spb_data\cdssetup\workspace\projects\amplificatorul audio\amplificatorul audio-PSpiceFiles\SCHEMATIC1\Parametric.sim ] 
+
+** Creating circuit file "Parametric.cir" 
+** WARNING: THIS AUTOMATICALLY GENERATED FILE MAY BE OVERWRITTEN BY SUBSEQUENT SIMULATIONS
+
+*Libraries: 
+* Profile Libraries :
+* Local Libraries :
+* From [PSPICE NETLIST] section of C:\Users\ojb_o\AppData\Roaming\SPB_Data\cdssetup\OrCAD_PSpice\24.1.0\PSpice.ini file:
+.lib "nom.lib" 
+
+*Analysis directives: 
+.TRAN  0 10ms 0 10us 
+.STEP LIN PARAM c1val 5n 100n 10n 
+.OPTIONS ADVCONV
+.PROBE64 V(alias(*)) I(alias(*)) W(alias(*)) D(alias(*)) NOISE(alias(*)) 
+.INC "..\SCHEMATIC1.net" 
+
+
+.END

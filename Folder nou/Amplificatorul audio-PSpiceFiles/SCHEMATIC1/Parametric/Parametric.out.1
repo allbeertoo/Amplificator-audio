@@ -1,0 +1,84 @@
+
+**** 05/16/25 00:03:33 *** PSpice 24.1.0 (26 February 2025) *** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-Parametric"  [ c:\users\ojb_o\appdata\roaming\spb_data\cdssetup\workspace\projects\amplificatorul audio\ampl
+
+
+ ****     CIRCUIT DESCRIPTION
+
+
+******************************************************************************
+
+
+
+
+** Creating circuit file "Parametric.cir" 
+** WARNING: THIS AUTOMATICALLY GENERATED FILE MAY BE OVERWRITTEN BY SUBSEQUENT SIMULATIONS
+
+*Libraries: 
+* Profile Libraries :
+* Local Libraries :
+* From [PSPICE NETLIST] section of C:\Users\ojb_o\AppData\Roaming\SPB_Data\cdssetup\OrCAD_PSpice\24.1.0\PSpice.ini file:
+.lib "nom.lib" 
+
+*Analysis directives: 
+.TRAN  0 10ms 0 10us 
+.STEP LIN PARAM TEMP -20 100 20 
+.TEMP -20 0 25 50 75 100
+.OPTIONS ADVCONV
+.PROBE64 V(alias(*)) I(alias(*)) W(alias(*)) D(alias(*)) NOISE(alias(*)) 
+.INC "..\SCHEMATIC1.net" 
+
+
+
+**** INCLUDING SCHEMATIC1.net ****
+* source AMPLIFICATORUL AUDIO
+X_U6B         N48511 N48649 VCC -VCC N48603 OPA2604/BB
+Q_Q3         VCC N47707 VOUT TIP41C
+Q_Q4         VCC N47637 N47707 TIP41C
+X_U6A         N48405 N48597 VCC -VCC N48497 OPA2604/BB
+V_-VCC         -VCC 0 -20
+D_D2         N47817 N47991 D1N914 
+R_R8         0 N48709 R_R8 1k TC=0,0 
+.model        R_R8 RES R=1 DEV=0.1% TC1=0 TC2=0
+C_C1         VIN N48297  10n  TC=0,0 
+R_R1         N49465 N48297 R_R1 90.9k TC=0,0 
+.model        R_R1 RES R=1 DEV=0.1% TC1=0 TC2=0
+R_R16         -VCC N48037  1k TC=0,0 
+R_R13         N48709 N49031 R_R13 15.4k TC=0,0 
+.model        R_R13 RES R=1 DEV=0.1% TC1=0 TC2=0
+X_U5B         N48297 N48393 VCC -VCC N48393 OPA2604/BB
+D_D1         N47711 N47817 D1N914 
+D_D4         N47991 N48037 D1N914 
+R_R2         N48393 N48405 R_R2 2.26k TC=0,0 
+.model        R_R2 RES R=1 DEV=0.1% TC1=0 TC2=0
+R_R15         N47637 VCC  1k TC=0,0 
+R_R7         N48649 N48929 R_R7 88.6k TC=0,0 
+.model        R_R7 RES R=1 DEV=0.1% TC1=0 TC2=0
+Q_Q7         VOUT N48163 -VCC TIP41C
+V_V3         VIN 0  AC 1
++SIN 0 700u 1000 0 0 0
+R_R3         0 N48597 R_R3 1k TC=0,0 
+.model        R_R3 RES R=1 DEV=0.1% TC1=0 TC2=0
+C_C2         0 N48405  10n  TC=0,0 
+D_D3         N47637 N47711 D1N914 
+R_R5         N48497 N48511 R_R5 1k TC=0,0 
+.model        R_R5 RES R=1 DEV=0.1% TC1=0 TC2=0
+R_R6         0 N48649 R_R6 12.41k TC=0,0 
+.model        R_R6 RES R=1 DEV=0.1% TC1=0 TC2=0
+V_VCC         VCC 0 20V
+X_U7B         N48603 N48709 VCC -VCC N47817 OPA2604/BB
+R_R4         N48597 N48911 R_R4 61.9k TC=0,0 
+.model        R_R4 RES R=1 DEV=0.1% TC1=0 TC2=0
+R_R17         VOUT 0  5 TC=0,0 
+Q_Q6         VOUT N48037 N48163 TIP42C
+X_R14         N48929 N48929 N48603 POT PARAMS: SET=1 VALUE=50k
+R_R18         0 N49465  2.74k TC=0,0 
+R_R19         N48911 N48497  2.05k TC=0,0 
+R_R20         N49031 N47817  590 TC=0,0 
+
+**** RESUMING Parametric.cir ****
+.END
+
+ERROR(ORPSIM-15049): Only one .TEMP value allowed with .STEP
+
